@@ -1,11 +1,13 @@
 <article class="publication-card publication-card--{{ include.position }}">
   <div class="publication-card__heading">
     <h4>
+      {% if include.publication.url or include.publication.doi != "" %}
       <a
         href="{% if include.publication.url %}{{ include.publication.url }}{% else %}https://doi.org/{{ include.publication.doi }}{% endif %}"
         target="_blank"
         rel="noopener noreferrer"
       >{{ include.publication.title }}</a>
+      {% else %}{{ include.publication.title }}{% endif %}
     </h4>
     <div class="publication-card__venue">
       <span><em>{{ include.publication.journal }}</em>{% if include.publication.ref and include.publication.ref != "" %}, {{ include.publication.ref }}{% endif %}{% if include.publication.note %} — {{ include.publication.note }}{% endif %}</span>
@@ -23,7 +25,7 @@
     aria-expanded="false"
     aria-controls="abstract-{{ include.topic_id }}-{{ include.id }}"
   >
-    Read full abstract
+    {% if include.publication.summary_only %}Read summary{% else %}Read full abstract{% endif %}
   </button>
   {% endif %}
 </article>

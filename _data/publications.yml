@@ -1,7 +1,199 @@
-# Full publication list. Newest first. `type`: article | preprint | chapter.
-# Author markup: <strong> highlights Seba; <sup>*</sup> equal contribution, <sup>†</sup> corresponding author.
+# Full publication list. Newest first. `type`: article | preprint | submitted | chapter.
+# Author markup: <strong> highlights Seba; <sup>*</sup> equal contribution, <sup>†</sup> corresponding author, <sup>‡</sup> shared last authorship.
+# `summary_only: true` labels the expandable text as a summary rather than the verbatim abstract.
 # `featured: true` + `image` + `blurb` puts an entry in the Selected publications block on the landing page.
-# Optional `url` overrides the DOI link (e.g. an arXiv page for a preprint).
+# Optional `url` overrides the DOI link (e.g. an arXiv page for a preprint); with neither doi nor url the title is not linked.
+- key: bracher2026forecasting
+  title: Multi-model forecasting of respiratory disease activity in Germany during the 2024–2025 season
+  authors: Johannes Bracher, Daniel Wolffram, Rodrigo Amaral Lind, Nils Bardeck, Michael Böhm, <strong>Seba
+    Contreras</strong>, Philipp Dönges, Felix Günther, Rolf Kaiser, Jan van de Kassteele, Alexander Kuhlmann,
+    Berit Lange, Barbora Nemcova, Viola Priesemann, Ulrich Reinacher, Isti Rodiah, Frank Sandmann, the
+    RESPINOW Study Group, Melanie Schienle
+  journal: PLOS Computational Biology
+  year: 2026
+  date: '2026-11-23'
+  doi: 10.1371/journal.pcbi.1014985
+  type: article
+  abstract: >-
+    Respiratory diseases cause considerable morbidity in autumn and winter and are a priority in
+    public health monitoring. In Germany, they are subject to a number of surveillance systems, including
+    both pathogen-specific and syndromic indicators. In this paper we present a collaborative multi-target
+    and multi-model real-time forecasting system rolled out during the 2024/25 season, and discuss
+    differences to earlier efforts carried out during the COVID-19 pandemic. We focus on general practitioner
+    consultations for acute respiratory infections (ARI) and hospitalizations for severe acute respiratory
+    infections (SARI), where a total of eight models were run to generate nowcasts and forecasts. In
+    addition, we consider confirmed cases of seasonal influenza and respiratory syncytial virus (RSV) where
+    one forecasting model each was available. As all indicators were subject to retrospective revisions,
+    forecasting models were combined with a nowcasting step. For the SARI and ARI indicators, we combined
+    the available models into an ensemble and conducted detailed quantitative evaluations. Nowcasts overall
+    showed convincing performance, even though for some models Christmas break effects led to an upward bias
+    in early January. Forecasts were overall well-calibrated and most models outperformed simple benchmark
+    models. When taking into account age-stratified targets, most observed performance differences to a
+    persistence baseline were statistically significant. Anticipating the peak timing and magnitude,
+    however, proved to be challenging, with many models predicting too flat curves with a too early
+    turnaround (e.g., in late January rather than mid-February for SARI). The combined ensemble forecast was
+    among the best-performing approaches, but unlike in previous related projects did not consistently
+    outperform individual models. We conclude by discussing learnings on the organization of collaborative
+    forecasting projects in post-COVID-19 times.
+  ref: 22(11), e1014985
+- key: amarallind2026synergistic
+  title: Synergistic effects of behavioral feedback and seasonality generate chaos in cooperative multi-pathogen systems
+  authors: Rodrigo Amaral Lind, Fakhteh Ghanbarnejad, <strong>Seba Contreras</strong><sup>†</sup>
+  journal: Chaos, Solitons & Fractals
+  year: 2026
+  date: '2026-10-10'
+  doi: 10.1016/j.chaos.2026.119260
+  type: article
+  ref: 213, 119260
+  summary_only: true
+  abstract: >-
+    Two pathogens spreading in one population, with waning immunity, behavioural feedback (contacts
+    fall as perceived risk rises) and seasonal forcing. Without forcing, cooperation between the pathogens
+    creates an abrupt jump between the disease-free and the endemic state through a backward bifurcation.
+    Seasonality and behavioural feedback, taken together, produce multi-year wave patterns — high-incidence
+    cycles driven by the season and low-incidence intervals driven by behaviour — and period-doubling
+    cascades to chaos arise from two distinct mechanisms, the seasonality–behaviour interplay and the
+    inter-pathogen cooperation. Cooperation widens the range of epidemic patterns a population can display.
+- key: xie2026robust
+  title: Robust resource allocation in spatio-temporal space–air–ground integrated networks via feedback-based particle swarm optimization
+  authors: Chenwei Xie, Xiu-Xiu Zhan, <strong>Seba Contreras</strong>, Zhongliang Zhao, Xianbin Cao
+  journal: Reliability Engineering & System Safety
+  year: 2026
+  date: '2026-09-22'
+  doi: 10.1016/j.ress.2026.113540
+  type: article
+  abstract: ''
+  ref: 278, 113540
+- key: fang2026fragility
+  title: Fragility of transport networks to path fragmentation
+  authors: Fanshu Fang, Márton Pósfai, <strong>Seba Contreras</strong><sup>‡</sup>, Ivan Bonamassa<sup>‡</sup>
+  journal: Reliability Engineering & System Safety
+  year: 2026
+  date: '2026-09-15'
+  doi: ''
+  type: article
+  abstract: ''
+  ref: accepted
+- key: pellini2026hearts
+  title: 'Synchronized hearts, desynchronized brains: a nonlinear dynamics perspective for function and failure'
+  authors: Irene Pellini<sup>*</sup>, Simon Bauer<sup>*</sup>, <strong>Seba Contreras</strong>, Rubén Fernández
+    Busnadiego, Anushka Deb, Sophia Hartmann, Sayedeh Hussaini, Dörte M. Katschinski, Sarah Köster, Stephan
+    E. Lehnart, Tobias Moser, Andreas Neef, Ulrich Parlitz, Silvio Rizzoli, Maria-Patapia Zafeiriou,
+    Wolfram-Hubertus Zimmermann<sup>‡</sup>, Johannes Zierenberg<sup>‡</sup>, Philip Bittihn<sup>‡</sup>, Viola
+    Priesemann<sup>‡</sup>
+  journal: arXiv preprint
+  year: 2026
+  date: '2026-11-04'
+  doi: 10.48550/arXiv.2611.06618
+  url: https://arxiv.org/abs/2611.06618
+  type: preprint
+  abstract: >-
+    Both the heart and the brain are built from electrically excitable cells, yet the emergent
+    dynamics of these organs could not differ more. In the myocardium, a coherent traveling wave of action
+    potentials ensures coordinated contraction; in the cerebral cortex, distributed, irregular spiking
+    underlies efficient information processing and the generation of behavior. Here, we illuminate the
+    principles that underlie the emergence of such distinct nonlinear dynamics using concepts from complex
+    systems. We trace these principles across scales from ion channels and cellular action potential
+    generation, through cellular coupling mechanisms and network architecture, to organ level dynamics and
+    clinical phenotypes. Designed to support either synchronized waves or desynchronized information
+    processing, the heart and the brain can thus be understood as operating on opposite sides of a
+    synchronization phase transition. Crossing this transition implies pathological dynamics in both
+    organs — loss of synchrony in the heart produces arrhythmia; excess synchrony in the brain leads to
+    epileptic seizures. We discuss how adaptation mechanisms, including plasticity, modulation, remodeling,
+    and learning, maintain the appropriate level of (de)synchronization. Overall, we provide a unified
+    excitable-system perspective, together with an educational notebook, to foster cross-disciplinary
+    insights into cardiac and neural function and pathology.
+  ref: arXiv:2611.06618
+- key: zhan2026source
+  title: 'Source detection in complex networks: observability, identifiability, and inference frameworks'
+  authors: Xiu-Xiu Zhan, Qiao Ke, Chengjun Zhang, Miao He, Chenwei Xie, <strong>Seba Contreras</strong>,
+    Zhongliang Zhao, Yi-Xiu Kong, Cong Li, Chuang Liu
+  journal: arXiv preprint
+  year: 2026
+  date: '2026-11-24'
+  doi: 10.48550/arXiv.2611.34652
+  url: https://arxiv.org/abs/2611.34652
+  type: preprint
+  abstract: >-
+    Tracing diffusion to its origin is a central inverse problem in complex networks, with
+    applications ranging from epidemic investigation and information spreading to cyber incidents and
+    disruptions in interconnected systems. Although source-detection methods have advanced along diverse
+    methodological lines, their capabilities cannot be assessed independently of the evidence on which they
+    operate. Network structure and diffusion dynamics determine which propagation histories are possible,
+    while the observation mechanism determines which traces of those histories are retained. This review
+    develops an information-centric and identifiability-aware perspective that connects these elements to
+    source inference. We organize existing research around three overlapping observation settings:
+    complete state snapshots, incomplete or noisy observations, and sensor-based observation and design.
+    Within this organization, we examine structural, probabilistic, message-passing, simulation-based, and
+    learning-based methods, comparing their required inputs, underlying assumptions, inference mechanisms,
+    and computational demands. System-theoretic observability, statistical identifiability, and
+    information-theoretic constraints provide complementary ways to examine what the available observations
+    can reveal, while separating limitations of the evidence from those of estimation. Drawing on
+    applications across epidemiological, information, biological, neural, and socioeconomic systems, we
+    identify challenges in uncertainty assessment, model robustness, transfer across networks, and the
+    acquisition of informative observations. This synthesis clarifies the conditions under which diffusion
+    sources can be identified and how inference methods should be selected according to the available
+    observations.
+  ref: arXiv:2611.34652
+- key: shi2026boundaries
+  title: 'From boundaries to centers: rethinking community detection in complex networks'
+  authors: Dinghua Shi, <strong>Seba Contreras</strong>, Rui Li
+  journal: Manuscript under review
+  year: 2026
+  date: '2026-12-01'
+  doi: ''
+  type: submitted
+  abstract: ''
+- key: valenzuela2026annomaf
+  title: 'ANNOMAF: a modular Nextflow pipeline for somatic variant annotation, clinical interpretation, and reporting in cancer genomics'
+  authors: C. F. Valenzuela-Araya<sup>*</sup>, A. Blanco<sup>*</sup>, B. Astudillo, J. Hillmer, C. Campano, M. Rojas,
+    E. Durán, B. Parra, K. Marcelain, Y. A. Bernal, G. Gómez, C. Klein, A. Daza-Sanchez, R. A. Verdugo,
+    D. Alvarez-Saravia, D. Medina-Ortiz, <strong>Seba Contreras</strong>, R. Armisén, K. Y. Oróstica
+  journal: Manuscript under review
+  year: 2026
+  date: '2026-11-15'
+  doi: ''
+  type: submitted
+  abstract: ''
+- key: koeppel2026rsv
+  title: 'Impact of non-pharmaceutical interventions targeted at COVID-19 pandemic on RSV burden: a systematic review and analysis'
+  authors: Lisa Köppel, Laura-Inés Böhler, …, <strong>Seba Contreras</strong>, …, Claudia Denkinger
+  journal: Manuscript under review
+  year: 2026
+  date: '2026-11-01'
+  doi: ''
+  type: submitted
+  abstract: ''
+- key: contreras2026cue
+  title: Cue-dependent dispersal turns ecological sinks into traps or into barriers to spatial rescue
+  authors: <strong>Seba Contreras</strong><sup>†</sup>, Pablo Moisset de Espanés, Rodrigo Ramos-Jiliberto<sup>†</sup>
+  journal: Manuscript under review
+  year: 2026
+  date: '2026-10-15'
+  doi: ''
+  type: submitted
+  abstract: ''
+- key: kettlitz2026observability
+  title: Factors shaping epidemic observability in cohort-based surveillance with self-testing and digital reporting
+  authors: Robyn J. N. Kettlitz<sup>*‡</sup>, Fanshu Fang<sup>*</sup>, Anamaria Daza-Sanchez, Janik Suer, David
+    Medina-Ortiz, Zhongliang Zhao, Stefanie Castell, André Karch, Veronika K. Jaeger, Álvaro Olivera-Nappa,
+    Karen Y. Oróstica<sup>‡</sup>, <strong>Seba Contreras</strong><sup>‡</sup>
+  journal: Manuscript under review
+  year: 2026
+  date: '2026-10-01'
+  doi: ''
+  type: submitted
+  abstract: ''
+- key: kettlitz2026waveform
+  title: Using waveform types, discrete Sobolev distances, and trend compatibility to cluster short time series of clinical data
+  authors: Robyn J. N. Kettlitz, Daniel Cisternas, Álvaro Olivera-Nappa, David Medina-Ortiz, <strong>Seba
+    Contreras</strong><sup>†</sup>
+  journal: Manuscript under review
+  year: 2026
+  date: '2026-09-20'
+  doi: ''
+  type: submitted
+  abstract: ''
 - key: contreras2026mechanics
   title: Mechanics of pandemics
   authors: <strong>Seba Contreras</strong><sup>†</sup>, Philipp Dönges, Laura Müller, Piklu Mallick, Sydney
@@ -14,7 +206,8 @@
   date: '2026-07-31'
   doi: 10.1016/j.eclinm.2026.104101
   type: article
-  abstract: COVID-19 and previous pandemics have shown how diseases can disrupt, threaten, and transform
+  abstract: >-
+    COVID-19 and previous pandemics have shown how diseases can disrupt, threaten, and transform
     daily life. Since pathogens and societies are continuously evolving, every pandemic is different.
     However, certain fundamental principles of disease transmission appear to hold true across different
     outbreaks. These "mechanisms" are grounded in natural laws or the very structure of our biology and
@@ -43,7 +236,8 @@
   date: '2026-07-29'
   doi: 10.1111/irv.70301
   type: article
-  abstract: 'Seasonal influenza imposes a substantial global health burden. The COVID-19 pandemic, accompanied
+  abstract: >-
+    'Seasonal influenza imposes a substantial global health burden. The COVID-19 pandemic, accompanied
     by widespread non-pharmaceutical interventions (NPIs), profoundly disrupted respiratory virus circulation,
     offering a unique opportunity to assess their broader epidemiological impact. This study aimed to
     quantify changes in influenza burden between the pre-pandemic and intra-pandemic periods. Within the
@@ -73,7 +267,8 @@
   date: '2026-06-19'
   doi: 10.1016/j.chaos.2026.118649
   type: article
-  abstract: 'HIV pre-exposure prophylaxis (PrEP) drastically reduces the risk of HIV infection if taken
+  abstract: >-
+    'HIV pre-exposure prophylaxis (PrEP) drastically reduces the risk of HIV infection if taken
     as prescribed, providing almost perfect protection even during unprotected sexual intercourse. Although
     this has been transformative in reducing new HIV infections among high-risk populations, it has also
     been linked to an increase in risk practices – a phenomenon known as risk compensation – thereby favoring
@@ -103,7 +298,8 @@
   date: '2026-02-17'
   doi: 10.48550/arXiv.2602.15447
   type: preprint
-  abstract: 'Household size impacts the spread of respiratory infectious diseases: Larger households tend
+  abstract: >-
+    'Household size impacts the spread of respiratory infectious diseases: Larger households tend
     to boost transmission by acquiring external infections more frequently and subsequently transmitting
     them back into the community. Furthermore, mandatory interventions primarily modulate contagion between
     households rather than within them. We developed an approach to quantify the role of household size
@@ -126,7 +322,8 @@
   date: '2025-10-29'
   doi: 10.1073/pnas.2524944122
   type: article
-  abstract: 'HIV pre-exposure prophylaxis (PrEP) is transforming global HIV prevention, but its implementation
+  abstract: >-
+    'HIV pre-exposure prophylaxis (PrEP) is transforming global HIV prevention, but its implementation
     coincides with observations of rising bacterial sexually transmitted infection (STI) rates among men
     who have sex with men, raising questions about whether PrEP is preventing one epidemic while facilitating
     others. To reconcile this apparent contradiction, we developed a minimal dynamical model of the simultaneous
@@ -167,7 +364,8 @@
   date: '2025-10-16'
   doi: 10.1186/s12889-025-24865-9
   type: article
-  abstract: 'BACKGROUND: On 12 December 2024, the Standing Committee on Vaccination (STIKO) recommended
+  abstract: >-
+    'BACKGROUND: On 12 December 2024, the Standing Committee on Vaccination (STIKO) recommended
     universal polio catch-up vaccination for children and adolescents up to 16, urging parents to check
     their children''s immunization status following detections of vaccine-derived poliovirus in wastewater.
     The Robert Koch Institute (RKI) also advised healthcare professionals to ensure vaccination coverage
@@ -212,7 +410,8 @@
   date: '2025-07-04'
   doi: 10.1016/j.chaos.2025.116782
   type: article
-  abstract: 'Metapopulation epidemic models help capture the spatial dimension of infectious disease spread
+  abstract: >-
+    'Metapopulation epidemic models help capture the spatial dimension of infectious disease spread
     by dividing heterogeneous populations into separate but interconnected communities, represented by
     nodes in a network. In the event of an epidemic, an important research question is, to what degree
     is the spatial information (i.e., regional or national) relevant for mitigation and (local) policymakers?
@@ -243,7 +442,8 @@
   date: '2025-03-24'
   doi: 10.1103/PhysRevResearch.7.013308
   type: article
-  abstract: Classically, endemic infectious diseases are expected to display relatively stable, predictable
+  abstract: >-
+    Classically, endemic infectious diseases are expected to display relatively stable, predictable
     infection dynamics. Accordingly, basic disease models such as the susceptible-infected-recovered-susceptible
     model display stable endemic states or recurrent seasonal waves. However, if the human population
     reacts to high infection numbers by mitigating the spread of the disease, then this delayed behavioral
@@ -267,7 +467,8 @@
   date: '2024-11-28'
   doi: 10.1016/j.canlet.2024.217348
   type: article
-  abstract: 'Cancers of unknown primary (CUP) are a heterogeneous group of aggressive metastatic cancers
+  abstract: >-
+    'Cancers of unknown primary (CUP) are a heterogeneous group of aggressive metastatic cancers
     where standardised diagnostic techniques fail to identify the organ where it originated, resulting
     in a poor prognosis and resistance to treatment. Recent advances in large-scale sequencing techniques
     have enabled the identification of mutational signatures specific to particular tumour subtypes, even
@@ -285,8 +486,7 @@
     in ML applied to CUP diagnosis and classification.'
   ref: 611, 217348
 - key: harries2025rsv
-  title: Novel multiplex tools in an epidemic panel improve prediction of RSV infection dynamics and disease
-    burden – a RESPINOW analysis
+  title: 'Novel multiplex tools in an epidemic panel improve prediction of RSV infection dynamics and disease burden: a RESPINOW analysis'
   authors: Manuela Harries, Carolina Judith Klett-Tammen, Isti Rodiah, Alex Dulovic, Veronika K. Jaeger,
     Jessica Krepel, <strong>Seba Contreras</strong>, Katrin Maak, Patrick Marsall, Annette Möller, Jana-Kristin
     Heise, Stefanie Castell, RESPINOW study group, Nicole Schneiderhan-Marra, André Karch, Berit Lange
@@ -295,7 +495,8 @@
   date: '2024-11-23'
   doi: 10.1101/2024.11.20.24317653
   type: preprint
-  abstract: 'Respiratory Syncytial Virus (RSV) is one of the leading causes of morbidity and mortality
+  abstract: >-
+    'Respiratory Syncytial Virus (RSV) is one of the leading causes of morbidity and mortality
     among infants and adult risk groups worldwide. Substantial case-underdetection and gaps in the understanding
     of reinfection dynamics of RSV limit reliable projection estimates. Here, we use a novel RSV multiplex
     serological assay in a population-based panel to estimate season and age-specific probability of reinfection
@@ -322,7 +523,8 @@
   date: '2024-08-14'
   doi: 10.3390/ijms25168851
   type: article
-  abstract: Peptides are bioactive molecules whose functional versatility in living organisms has led
+  abstract: >-
+    Peptides are bioactive molecules whose functional versatility in living organisms has led
     to successful applications in diverse fields. In recent years, the amount of data describing peptide
     sequences and function collected in open repositories has substantially increased, allowing the application
     of more complex computational models to study the relations between the peptide composition and function.
@@ -350,7 +552,8 @@
   date: '2024-07-11'
   doi: 10.1038/s41598-024-66885-2
   type: article
-  abstract: 'Genomic surveillance (GS) programmes were crucial in identifying and quantifying the mutating
+  abstract: >-
+    'Genomic surveillance (GS) programmes were crucial in identifying and quantifying the mutating
     patterns of SARS-CoV-2 during the COVID-19 pandemic. In this work, we develop a Bayesian framework
     to quantify the relative transmissibility of different variants tailored for regions with limited
     GS. We use it to study the relative transmissibility of SARS-CoV-2 variants in Chile. Among the 3443
@@ -373,7 +576,8 @@
   date: '2023-05-26'
   doi: 10.1016/j.lanepe.2023.100664
   type: article
-  abstract: On May 5th 2023, the World Health Organisation declared that COVID-19 does not constitute
+  abstract: >-
+    On May 5th 2023, the World Health Organisation declared that COVID-19 does not constitute
     a Public Health Emergency of International Concern (PHEIC) anymore, advising that it is time to transition
     to long-term management of the COVID-19 pandemic. With the PHEIC being over, will COVID-19 become
     endemic, and what does that imply? As SARS-CoV-2 is highly transmissible and immunity against it wanes,
@@ -395,7 +599,8 @@
   date: '2023-01-18'
   doi: 10.1038/s41467-022-35512-x
   type: article
-  abstract: 'Large-scale events like the UEFA Euro 2020 football (soccer) championship offer a unique
+  abstract: >-
+    'Large-scale events like the UEFA Euro 2020 football (soccer) championship offer a unique
     opportunity to quantify the impact of gatherings on the spread of COVID-19, as the number and dates
     of matches played by participating countries resembles a randomized study. Using Bayesian modeling
     and the gender imbalance in COVID-19 data, we attribute 840,000 (95% CI: [0.39M, 1.26M]) COVID-19
@@ -421,7 +626,8 @@
   date: '2023-01-03'
   doi: 10.1016/j.chaos.2022.113093
   type: article
-  abstract: Genomic surveillance of infectious diseases allows monitoring circulating and emerging variants
+  abstract: >-
+    Genomic surveillance of infectious diseases allows monitoring circulating and emerging variants
     and quantifying their epidemic potential. However, due to the high costs associated with genomic sequencing,
     only a limited number of samples can be analysed. Thus, it is critical to understand how sampling
     impacts the information generated. Here, we combine a compartmental model for the spread of COVID-19
@@ -446,7 +652,8 @@
   date: '2022-08-18'
   doi: 10.1186/s12967-022-03572-8
   type: article
-  abstract: 'BACKGROUND: Recently, extensive cancer genomic studies have revealed mutational and clinical
+  abstract: >-
+    'BACKGROUND: Recently, extensive cancer genomic studies have revealed mutational and clinical
     data of large cohorts of cancer patients. For example, the Pan-Lung Cancer 2016 dataset (part of The
     Cancer Genome Atlas project), summarises the mutational and clinical profiles of different subtypes
     of Lung Cancer (LC). Mutational and clinical signatures have been used independently for tumour typification
@@ -477,7 +684,8 @@
   date: '2022-07-01'
   doi: 10.3389/fmolb.2022.898627
   type: article
-  abstract: Computational methods in protein engineering often require encoding amino acid sequences,
+  abstract: >-
+    Computational methods in protein engineering often require encoding amino acid sequences,
     i.e., converting them into numeric arrays. Physicochemical properties are a typical choice to define
     encoders, where we replace each amino acid by its value for a given property. However, what property
     (or group thereof) is best for a given predictive task remains an open problem. In this work, we generalize
@@ -501,7 +709,8 @@
   date: '2022-06-01'
   doi: 10.1007/s10182-022-00449-5
   type: article
-  abstract: At the beginning of the COVID-19 pandemic, very little was known about both the disease and
+  abstract: >-
+    At the beginning of the COVID-19 pandemic, very little was known about both the disease and
     the virus that caused it. As more information became available, the public awareness reached unprecedented
     scales; epidemiological terms such as incidence or reproduction number infected our daily conversations.
     Consequently, high pressure fell on the shoulders of policymakers, who were expected to point us to
@@ -517,7 +726,8 @@
   date: '2022-03-01'
   doi: 10.1016/j.lana.2022.100203
   type: article
-  abstract: The emergence of SARS-CoV-2 variants with enhanced transmissibility and partial immune escape
+  abstract: >-
+    The emergence of SARS-CoV-2 variants with enhanced transmissibility and partial immune escape
     (also known as Variants of Concern, VOC) has characterised the second year of the COVID-19 pandemic.
     Genomic surveillance allows identifying hidden, fast-spreading lineages and VOCs before they become
     a public health threat. The Chilean Public Health Institute (Instituto de Salud Pública, ISP) has
@@ -535,7 +745,8 @@
   date: '2022-02-01'
   doi: 10.3389/fphy.2022.842180
   type: article
-  abstract: Pharmaceutical and non-pharmaceutical interventions (NPIs) have been crucial for controlling
+  abstract: >-
+    Pharmaceutical and non-pharmaceutical interventions (NPIs) have been crucial for controlling
     COVID-19. They are complemented by voluntary health-protective behavior, building a complex interplay
     between risk perception, behavior, and disease spread. We studied how voluntary health-protective
     behavior and vaccination willingness impact the long-term dynamics. We analyzed how different levels
@@ -558,7 +769,8 @@
   date: '2022-02-01'
   doi: 10.3389/fnut.2022.831696
   type: article
-  abstract: A growing body of evidence indicates that dietary polyphenols could be used as an early intervention
+  abstract: >-
+    A growing body of evidence indicates that dietary polyphenols could be used as an early intervention
     to treat glucose-insulin (G-I) dysregulation. However, studies report heterogeneous information, and
     the targets of the intervention remain largely elusive. In this work, we provide a general methodology
     to quantify the effects of any given polyphenol-rich food or formulae over glycemic regulation in
@@ -586,7 +798,8 @@
   date: '2022-01-01'
   doi: 10.1016/j.lanepe.2021.100277
   type: article
-  abstract: The COVID-19 pandemic changed nearly every aspect of our lives. The rapid spread of the disease
+  abstract: >-
+    The COVID-19 pandemic changed nearly every aspect of our lives. The rapid spread of the disease
     exposed several layers of inequality that it has exploited to propagate preferentially. We find these
     layers in different contexts and levels, such as the impossibility to self-isolate and do remote work
     (at the individual level) or economic constraints to deploy a fast vaccination program (at the country
@@ -613,7 +826,8 @@
   date: '2021-10-01'
   doi: 10.1126/sciadv.abg2243
   type: article
-  abstract: The traditional long-term solutions for epidemic control involve eradication or population
+  abstract: >-
+    The traditional long-term solutions for epidemic control involve eradication or population
     immunity. Here, we analytically derive the existence of a third viable solution; a stable equilibrium
     at low case numbers, where test-trace-and-isolate policies partially compensate for local spreading
     events and only moderate restrictions remain necessary. In this equilibrium, daily cases stabilize
@@ -635,7 +849,8 @@
   date: '2021-09-01'
   doi: 10.1371/journal.pcbi.1009288
   type: article
-  abstract: Mass vaccination offers a promising exit strategy for the COVID-19 pandemic. However, as vaccination
+  abstract: >-
+    Mass vaccination offers a promising exit strategy for the COVID-19 pandemic. However, as vaccination
     progresses, demands to lift restrictions increase, despite most of the population remaining susceptible.
     Using our age-stratified SEIRD-ICU compartmental model and curated epidemiological and vaccination
     data, we quantified the rate (relative to vaccination progress) at which countries can lift non-pharmaceutical
@@ -666,7 +881,8 @@
   date: '2021-03-01'
   doi: 10.1016/S1473-3099(21)00167-5
   type: article
-  abstract: The sudden outbreak and global spread of COVID-19 took the world by surprise. Policy makers
+  abstract: >-
+    The sudden outbreak and global spread of COVID-19 took the world by surprise. Policy makers
     started to work side-by-side with theoreticians, as there were and still are many unknowns, especially
     regarding properties of virus variants, and the subsequent future development of the pandemic. In
     times of uncertainty, mathematical models have shed light on the evolution of the pandemic to the
@@ -682,7 +898,8 @@
   date: '2021-01-01'
   doi: 10.1038/s41467-020-20699-8
   type: article
-  abstract: Without a cure, vaccine, or proven long-term immunity against SARS-CoV-2, test-trace-and-isolate
+  abstract: >-
+    Without a cure, vaccine, or proven long-term immunity against SARS-CoV-2, test-trace-and-isolate
     (TTI) strategies present a promising tool to contain its spread. For any TTI strategy, however, mitigation
     is challenged by pre- and asymptomatic transmission, TTI-avoiders, and undetected spreaders, which
     strongly contribute to “hidden” infection chains. Here, we study a semi-analytical model and identify
@@ -703,7 +920,8 @@
   date: '2020-12-01'
   doi: 10.3389/fpubh.2020.556689
   type: article
-  abstract: In the absence of a consensus protocol to slow down the spread of SARS-CoV-2, policymakers
+  abstract: >-
+    In the absence of a consensus protocol to slow down the spread of SARS-CoV-2, policymakers
     need real-time indicators to support decisions in public health matters. The Effective Reproduction
     Number (Rt) represents the number of secondary infections generated per each case and can be dramatically
     modified by applying effective interventions. However, current methodologies to calculate Rt from
@@ -725,7 +943,8 @@
   date: '2020-11-01'
   doi: 10.1016/j.is.2020.101557
   type: article
-  abstract: Tremendous advances in different areas of knowledge are producing vast volumes of data, a
+  abstract: >-
+    Tremendous advances in different areas of knowledge are producing vast volumes of data, a
     quantity so large that it has made necessary the development of new computational algorithms. Among
     the algorithms developed, we find Machine Learning models and specific data mining techniques that
     might be useful for all areas of knowledge. The use of computational tools for data analysis is increasingly
@@ -760,7 +979,8 @@
   date: '2020-10-01'
   doi: 10.1016/j.chaos.2020.110087
   type: article
-  abstract: COVID-19 pandemic has reshaped our world in a timescale much shorter than what we can understand.
+  abstract: >-
+    COVID-19 pandemic has reshaped our world in a timescale much shorter than what we can understand.
     Particularities of SARS-CoV-2, such as its persistence in surfaces and the lack of a curative treatment
     or vaccine against COVID-19, have pushed authorities to apply restrictive policies to control its
     spreading. As data drove most of the decisions made in this global contingency, their quality is a
@@ -788,7 +1008,8 @@
   date: '2020-07-01'
   doi: 10.1016/j.chaos.2020.109925
   type: article
-  abstract: The outbreak and propagation of COVID-19 have posed a considerable challenge to modern society.
+  abstract: >-
+    The outbreak and propagation of COVID-19 have posed a considerable challenge to modern society.
     In particular, the different restrictive actions taken by governments to prevent the spread of the
     virus have changed the way humans interact and conceive interaction. Due to geographical, behavioral,
     or economic factors, different sub-groups among a population are more (or less) likely to interact,
@@ -807,7 +1028,8 @@
   date: '2020-07-01'
   doi: 10.3389/fphy.2020.00304
   type: article
-  abstract: Due to the particularities of SARS-CoV-2, public health policies have played a crucial role
+  abstract: >-
+    Due to the particularities of SARS-CoV-2, public health policies have played a crucial role
     in the control of the COVID-19 pandemic. Epidemiological parameters for assessing the stage of the
     outbreak, such as the Effective Reproduction Number (Rt), are not always straightforward to calculate,
     raising barriers between the scientific community and non-scientific decision-making actors. The combination
@@ -832,7 +1054,8 @@
   date: '2020-06-27'
   doi: 10.1016/j.mineng.2020.106494
   type: article
-  abstract: If variability of input data for rheological measurements is not adequately included, their
+  abstract: >-
+    If variability of input data for rheological measurements is not adequately included, their
     associated uncertainty and subsequent modelling can be underrated. Mineral pulp rheology determination
     is commonly done through triplicate tests, with such variability reported as multiples of a standard
     deviation, with the potential for underestimation. In the present work, a novel statistically-based
@@ -860,7 +1083,8 @@
   date: '2020-03-01'
   doi: 10.3389/fbioe.2020.00195
   type: article
-  abstract: Existing mathematical models for the glucose-insulin (G-I) dynamics often involve variables
+  abstract: >-
+    Existing mathematical models for the glucose-insulin (G-I) dynamics often involve variables
     that are not susceptible to direct measurement. Standard clinical tests for measuring G-I levels for
     diagnosing potential diseases are simple and relatively cheap, but seldom give enough information
     to allow the identification of model parameters within the range in which they have a biological meaning,
@@ -891,7 +1115,8 @@
   date: '2020-02-01'
   doi: 10.3389/fmolb.2020.00013
   type: article
-  abstract: In highly non-linear datasets, attributes or features do not allow readily finding visual
+  abstract: >-
+    In highly non-linear datasets, attributes or features do not allow readily finding visual
     patterns for identifying common underlying behaviors. Therefore, it is not possible to achieve classification
     or regression using linear or mildly non-linear hyperspace partition functions. Hence, supervised
     learning models based on the application of most existing algorithms are limited, and their performance
